@@ -66,7 +66,7 @@ public class DatabaseSeeder implements CommandLineRunner {
             presensi.setJamPresensi(LocalTime.now().format(DateTimeFormatter.ofPattern("HH:mm:ss")));
             presensi.setPertemuanKe((i % 14) + 1);
             presensi.setStatus(statusList[random.nextInt(statusList.length)]);
-            presensi.setNimMhs("0920240027");
+            presensi.setNimMhs("0920240020");
             presensi.setRuangan("Lab Komputer " + (random.nextInt(3) + 1));
             presensi.setDosenPengampu(dosen[index]);
 
